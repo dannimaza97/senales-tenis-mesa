@@ -1,1071 +1,1085 @@
 {
-  "fecha_utc": "2026-11-27T22:33:41.324099+00:00",
+  "fecha_utc": "2026-11-28T21:14:51.196280+00:00",
   "origen": "BetsAPI upcoming, primera pagina por liga",
   "nota": "Partidos sin prediccion ni recomendacion",
   "partidos": [
     {
-      "event_id": "13515458",
-      "liga": "TT Elite Series",
-      "home": "Miroslaw Lewczuk",
-      "away": "Jakub Skorupa",
-      "hora_utc": "2026-11-27T22:35:00+00:00"
-    },
-    {
-      "event_id": "13516842",
+      "event_id": "13521120",
       "liga": "Setka Cup",
-      "home": "Dmytro Derevynskyi",
-      "away": "Oleksandr Gomilko",
-      "hora_utc": "2026-11-27T22:35:00+00:00"
+      "home": "Bohdan Chaikovskyi",
+      "away": "Ihor Sukovatyi",
+      "hora_utc": "2026-11-28T21:15:00+00:00"
     },
     {
-      "event_id": "13515504",
-      "liga": "TT Elite Series",
-      "home": "Szymon Brud",
-      "away": "Radoslaw Malinowski",
-      "hora_utc": "2026-11-27T22:45:00+00:00"
-    },
-    {
-      "event_id": "13520101",
-      "liga": "TT Elite Series",
-      "home": "Michal Paszkiewicz",
-      "away": "Rafal Adach",
-      "hora_utc": "2026-11-27T22:45:00+00:00"
-    },
-    {
-      "event_id": "13516806",
-      "liga": "Setka Cup",
-      "home": "Volodymyr Dobrovolskyi",
-      "away": "Andrii Kotiash",
-      "hora_utc": "2026-11-27T22:45:00+00:00"
-    },
-    {
-      "event_id": "13513432",
-      "liga": "TT Elite Series",
-      "home": "Michal Skorski",
-      "away": "Mikolaj Lukaszewski",
-      "hora_utc": "2026-11-27T22:55:00+00:00"
-    },
-    {
-      "event_id": "13521732",
-      "liga": "TT Elite Series",
-      "home": "Igor Szymanski",
-      "away": "Michal Guzik",
-      "hora_utc": "2026-11-27T22:55:00+00:00"
-    },
-    {
-      "event_id": "13517011",
-      "liga": "Setka Cup",
-      "home": "Valeriy Melnik",
-      "away": "Yevhen Masko",
-      "hora_utc": "2026-11-27T22:55:00+00:00"
-    },
-    {
-      "event_id": "13521687",
+      "event_id": "13524409",
       "liga": "TT Cup",
-      "home": "Lukas Vich",
-      "away": "Radek Zeman",
-      "hora_utc": "2026-11-27T22:55:00+00:00"
+      "home": "Jan Krupnik",
+      "away": "Michal Macurak",
+      "hora_utc": "2026-11-28T21:15:00+00:00"
     },
     {
-      "event_id": "13521737",
+      "event_id": "13520095",
+      "liga": "TT Elite Series",
+      "home": "Roman Wiza",
+      "away": "Rafal Adach",
+      "hora_utc": "2026-11-28T21:20:00+00:00"
+    },
+    {
+      "event_id": "13526131",
       "liga": "TT Elite Series",
       "home": "Jacek Oracz",
-      "away": "Miroslaw Warzecha",
-      "hora_utc": "2026-11-27T23:00:00+00:00"
+      "away": "Artur Kubiak",
+      "hora_utc": "2026-11-28T21:20:00+00:00"
     },
     {
-      "event_id": "13516691",
-      "liga": "Setka Cup",
-      "home": "Ivan Romaniak",
-      "away": "Nazar Kovalchuk",
-      "hora_utc": "2026-11-27T23:00:00+00:00"
-    },
-    {
-      "event_id": "13513878",
-      "liga": "Czech Liga Pro",
-      "home": "Jan Pleskot",
-      "away": "Lubor Sulava",
-      "hora_utc": "2026-11-27T23:00:00+00:00"
-    },
-    {
-      "event_id": "13514367",
-      "liga": "Czech Liga Pro",
-      "home": "Dmitro Parhomenko",
-      "away": "Alexander Mikuska",
-      "hora_utc": "2026-11-27T23:00:00+00:00"
-    },
-    {
-      "event_id": "13519156",
-      "liga": "Czech Liga Pro",
-      "home": "Petr Zmuda",
-      "away": "Patrik Pycha",
-      "hora_utc": "2026-11-27T23:00:00+00:00"
-    },
-    {
-      "event_id": "13515503",
-      "liga": "TT Elite Series",
-      "home": "Bartosz Sulkowski",
-      "away": "Szymon Brud",
-      "hora_utc": "2026-11-27T23:05:00+00:00"
-    },
-    {
-      "event_id": "13517200",
-      "liga": "Setka Cup",
-      "home": "Maxim Marchuk",
-      "away": "Valentyn Lobas",
-      "hora_utc": "2026-11-27T23:05:00+00:00"
-    },
-    {
-      "event_id": "13518813",
-      "liga": "TT Elite Series",
-      "home": "Robert Szymik",
-      "away": "Pawel Kurek",
-      "hora_utc": "2026-11-27T23:10:00+00:00"
-    },
-    {
-      "event_id": "13517050",
-      "liga": "Setka Cup",
-      "home": "Denys Kantarevych",
-      "away": "Ivan Fashchevskyi",
-      "hora_utc": "2026-11-27T23:15:00+00:00"
-    },
-    {
-      "event_id": "13515457",
-      "liga": "TT Elite Series",
-      "home": "Michal Natkaniec",
-      "away": "Miroslaw Lewczuk",
-      "hora_utc": "2026-11-27T23:25:00+00:00"
-    },
-    {
-      "event_id": "13516856",
+      "event_id": "13521492",
       "liga": "Setka Cup",
       "home": "Roman Reznychenko",
-      "away": "Evgeniy Pismenniy",
-      "hora_utc": "2026-11-27T23:25:00+00:00"
+      "away": "Alexander Tuzhylin",
+      "hora_utc": "2026-11-28T21:25:00+00:00"
     },
     {
-      "event_id": "13518676",
+      "event_id": "13524468",
+      "liga": "TT Cup",
+      "home": "Adam Kosacky",
+      "away": "Marek Kulisek",
+      "hora_utc": "2026-11-28T21:25:00+00:00"
+    },
+    {
+      "event_id": "13520492",
       "liga": "TT Elite Series",
-      "home": "Radoslaw Malinowski",
-      "away": "Piotr Maruszak",
-      "hora_utc": "2026-11-27T23:30:00+00:00"
+      "home": "Piotr Maruszak",
+      "away": "Mateusz Woskowicz",
+      "hora_utc": "2026-11-28T21:30:00+00:00"
     },
     {
-      "event_id": "13516679",
-      "liga": "Setka Cup",
-      "home": "Ruslan Haiseniuk",
-      "away": "Volodymyr Plishylo",
-      "hora_utc": "2026-11-27T23:30:00+00:00"
+      "event_id": "13524563",
+      "liga": "TT Elite Series",
+      "home": "Jakub Skorupa",
+      "away": "Mateusz Karpiuk",
+      "hora_utc": "2026-11-28T21:30:00+00:00"
     },
     {
-      "event_id": "13513811",
+      "event_id": "13526163",
+      "liga": "TT Elite Series",
+      "home": "Mikolaj Lukaszewski",
+      "away": "Dawid Kotwica",
+      "hora_utc": "2026-11-28T21:30:00+00:00"
+    },
+    {
+      "event_id": "13519147",
       "liga": "Czech Liga Pro",
-      "home": "Marek Placek",
-      "away": "Frantisek Briza",
-      "hora_utc": "2026-11-27T23:30:00+00:00"
+      "home": "Robin Pacha",
+      "away": "Denis Hofman",
+      "hora_utc": "2026-11-28T21:30:00+00:00"
     },
     {
-      "event_id": "13514002",
+      "event_id": "13519205",
       "liga": "Czech Liga Pro",
-      "home": "Miroslav Necas",
-      "away": "Vaclav Dolezal",
-      "hora_utc": "2026-11-27T23:30:00+00:00"
+      "home": "Matyas Kolek",
+      "away": "Zbynek Zientek",
+      "hora_utc": "2026-11-28T21:30:00+00:00"
     },
     {
-      "event_id": "13514293",
+      "event_id": "13519208",
+      "liga": "Czech Liga Pro",
+      "home": "Frantisek Briza",
+      "away": "Tibor Kolenic",
+      "hora_utc": "2026-11-28T21:30:00+00:00"
+    },
+    {
+      "event_id": "13519231",
+      "liga": "Czech Liga Pro",
+      "home": "Michal Blaha",
+      "away": "Radek Adamczyk",
+      "hora_utc": "2026-11-28T21:30:00+00:00"
+    },
+    {
+      "event_id": "13519293",
       "liga": "Czech Liga Pro",
       "home": "Karel Brozhik",
-      "away": "Ales Bayer",
-      "hora_utc": "2026-11-27T23:30:00+00:00"
+      "away": "Vladimir Cermak",
+      "hora_utc": "2026-11-28T21:30:00+00:00"
     },
     {
-      "event_id": "13520100",
+      "event_id": "13521618",
       "liga": "TT Elite Series",
-      "home": "Rafal Adach",
-      "away": "Fabian Sikora",
-      "hora_utc": "2026-11-27T23:35:00+00:00"
+      "home": "Robert Szymik",
+      "away": "Mateusz Sikon",
+      "hora_utc": "2026-11-28T21:45:00+00:00"
     },
     {
-      "event_id": "13516892",
+      "event_id": "13521033",
       "liga": "Setka Cup",
-      "home": "Yan Krol",
-      "away": "Oleksandr Gomilko",
-      "hora_utc": "2026-11-27T23:35:00+00:00"
+      "home": "Vitaliy Zharskiy",
+      "away": "Oleksii Rodin",
+      "hora_utc": "2026-11-28T21:45:00+00:00"
     },
     {
-      "event_id": "13517218",
-      "liga": "Setka Cup",
-      "home": "Volodymyr Korobko",
-      "away": "Vladyslav Kovalchuk",
-      "hora_utc": "2026-11-27T23:45:00+00:00"
+      "event_id": "13524469",
+      "liga": "TT Cup",
+      "home": "Martin Sulc",
+      "away": "Marek Kulisek",
+      "hora_utc": "2026-11-28T21:55:00+00:00"
     },
     {
-      "event_id": "13518674",
+      "event_id": "13520397",
       "liga": "TT Elite Series",
-      "home": "Radoslaw Malinowski",
+      "home": "Bartosz Sulkowski",
       "away": "Mateusz Woskowicz",
-      "hora_utc": "2026-11-27T23:50:00+00:00"
+      "hora_utc": "2026-11-28T22:00:00+00:00"
     },
     {
-      "event_id": "13518677",
+      "event_id": "13524568",
       "liga": "TT Elite Series",
-      "home": "Michal Paszkiewicz",
-      "away": "Mariusz Baron",
-      "hora_utc": "2026-11-27T23:55:00+00:00"
+      "home": "Dariusz Maszczynski",
+      "away": "Krzysztof Malcher",
+      "hora_utc": "2026-11-28T22:00:00+00:00"
     },
     {
-      "event_id": "13517162",
-      "liga": "Setka Cup",
-      "home": "Alexander Tuzhylin",
-      "away": "Yevhen Masko",
-      "hora_utc": "2026-11-27T23:55:00+00:00"
+      "event_id": "13520094",
+      "liga": "TT Elite Series",
+      "home": "Jakub Nowak",
+      "away": "Rafal Adach",
+      "hora_utc": "2026-11-28T22:05:00+00:00"
     },
     {
-      "event_id": "13516798",
-      "liga": "Setka Cup",
-      "home": "Denys Shcherbak",
-      "away": "Ivan Romaniak",
-      "hora_utc": "2026-11-28T00:00:00+00:00"
-    },
-    {
-      "event_id": "13513539",
-      "liga": "Czech Liga Pro",
-      "home": "Patrik Pycha",
-      "away": "Marcel Pikous",
-      "hora_utc": "2026-11-28T00:00:00+00:00"
-    },
-    {
-      "event_id": "13514232",
-      "liga": "Czech Liga Pro",
-      "home": "Lubor Sulava",
-      "away": "Rotislav Hasmanda",
-      "hora_utc": "2026-11-28T00:00:00+00:00"
-    },
-    {
-      "event_id": "13514373",
-      "liga": "Czech Liga Pro",
-      "home": "Alexander Mikuska",
-      "away": "Adam Svoboda",
-      "hora_utc": "2026-11-28T00:00:00+00:00"
-    },
-    {
-      "event_id": "13517274",
+      "event_id": "13521008",
       "liga": "Setka Cup",
       "home": "Valentyn Lobas",
-      "away": "Vitalii Kobets",
-      "hora_utc": "2026-11-28T00:05:00+00:00"
-    },
-    {
-      "event_id": "13515502",
-      "liga": "TT Elite Series",
-      "home": "Szymon Brud",
-      "away": "Piotr Maruszak",
-      "hora_utc": "2026-11-28T00:15:00+00:00"
-    },
-    {
-      "event_id": "13517083",
-      "liga": "Setka Cup",
-      "home": "Volodymyr Dobrovolskyi",
-      "away": "Denys Kantarevych",
-      "hora_utc": "2026-11-28T00:15:00+00:00"
-    },
-    {
-      "event_id": "13518818",
-      "liga": "TT Elite Series",
-      "home": "Pawel Kurek",
-      "away": "Fabian Sikora",
-      "hora_utc": "2026-11-28T00:20:00+00:00"
-    },
-    {
-      "event_id": "13517244",
-      "liga": "Setka Cup",
-      "home": "Evgeniy Pismenniy",
-      "away": "Roman Cherevko",
-      "hora_utc": "2026-11-28T00:25:00+00:00"
-    },
-    {
-      "event_id": "13516816",
-      "liga": "Setka Cup",
-      "home": "Volodymyr Plishylo",
-      "away": "Oleh Napirko",
-      "hora_utc": "2026-11-28T00:30:00+00:00"
-    },
-    {
-      "event_id": "13514414",
-      "liga": "Czech Liga Pro",
-      "home": "Jan Pleskot",
-      "away": "Miroslav Necas",
-      "hora_utc": "2026-11-28T00:30:00+00:00"
-    },
-    {
-      "event_id": "13514421",
-      "liga": "Czech Liga Pro",
-      "home": "Dmitro Parhomenko",
-      "away": "Marek Placek",
-      "hora_utc": "2026-11-28T00:30:00+00:00"
-    },
-    {
-      "event_id": "13519198",
-      "liga": "Czech Liga Pro",
-      "home": "Petr Zmuda",
-      "away": "Karel Brozhik",
-      "hora_utc": "2026-11-28T00:30:00+00:00"
-    },
-    {
-      "event_id": "13515456",
-      "liga": "TT Elite Series",
-      "home": "Miroslaw Lewczuk",
-      "away": "Krzysztof Bladziak",
-      "hora_utc": "2026-11-28T00:35:00+00:00"
-    },
-    {
-      "event_id": "13515501",
-      "liga": "TT Elite Series",
-      "home": "Mateusz Woskowicz",
-      "away": "Szymon Brud",
-      "hora_utc": "2026-11-28T00:35:00+00:00"
-    },
-    {
-      "event_id": "13517286",
-      "liga": "Setka Cup",
-      "home": "Dmytro Derevynskyi",
       "away": "Maxim Marchuk",
-      "hora_utc": "2026-11-28T00:35:00+00:00"
+      "hora_utc": "2026-11-28T22:05:00+00:00"
     },
     {
-      "event_id": "13518788",
+      "event_id": "13521225",
+      "liga": "Setka Cup",
+      "home": "Dmytro Shchegelskyi",
+      "away": "Oleksandr Pohonov",
+      "hora_utc": "2026-11-28T22:15:00+00:00"
+    },
+    {
+      "event_id": "13524561",
       "liga": "TT Elite Series",
-      "home": "Robert Szymik",
-      "away": "Michal Paszkiewicz",
-      "hora_utc": "2026-11-28T00:45:00+00:00"
+      "home": "Mateusz Baran",
+      "away": "Mateusz Karpiuk",
+      "hora_utc": "2026-11-28T22:20:00+00:00"
     },
     {
-      "event_id": "13517288",
-      "liga": "Setka Cup",
-      "home": "Vladyslav Kovalchuk",
-      "away": "Andrii Kotiash",
-      "hora_utc": "2026-11-28T00:45:00+00:00"
-    },
-    {
-      "event_id": "13518768",
+      "event_id": "13520624",
       "liga": "TT Elite Series",
-      "home": "Bartosz Sulkowski",
-      "away": "Piotr Maruszak",
-      "hora_utc": "2026-11-28T00:55:00+00:00"
+      "home": "Piotr Maruszak",
+      "away": "Karol Sulkowski",
+      "hora_utc": "2026-11-28T22:25:00+00:00"
     },
     {
-      "event_id": "13517088",
+      "event_id": "13521046",
       "liga": "Setka Cup",
-      "home": "Valeriy Melnik",
-      "away": "Roman Reznychenko",
-      "hora_utc": "2026-11-28T00:55:00+00:00"
+      "home": "Oleksandr Dukhovenko",
+      "away": "Artem Chepurnyi",
+      "hora_utc": "2026-11-28T22:25:00+00:00"
     },
     {
-      "event_id": "13517022",
-      "liga": "Setka Cup",
-      "home": "Ruslan Haiseniuk",
-      "away": "Nazar Kovalchuk",
-      "hora_utc": "2026-11-28T01:00:00+00:00"
+      "event_id": "13524456",
+      "liga": "TT Cup",
+      "home": "Adam Kral",
+      "away": "Adam Kosacky",
+      "hora_utc": "2026-11-28T22:25:00+00:00"
     },
     {
-      "event_id": "13513544",
-      "liga": "Czech Liga Pro",
-      "home": "Marcel Pikous",
-      "away": "Ales Bayer",
-      "hora_utc": "2026-11-28T01:00:00+00:00"
-    },
-    {
-      "event_id": "13513999",
-      "liga": "Czech Liga Pro",
-      "home": "Rotislav Hasmanda",
-      "away": "Vaclav Dolezal",
-      "hora_utc": "2026-11-28T01:00:00+00:00"
-    },
-    {
-      "event_id": "13514576",
-      "liga": "Czech Liga Pro",
-      "home": "Adam Svoboda",
-      "away": "Frantisek Briza",
-      "hora_utc": "2026-11-28T01:00:00+00:00"
-    },
-    {
-      "event_id": "13516800",
-      "liga": "Setka Cup",
-      "home": "Yan Krol",
-      "away": "Valentyn Lobas",
-      "hora_utc": "2026-11-28T01:05:00+00:00"
-    },
-    {
-      "event_id": "13518730",
+      "event_id": "13521617",
       "liga": "TT Elite Series",
-      "home": "Rafal Adach",
-      "away": "Mariusz Baron",
-      "hora_utc": "2026-11-28T01:10:00+00:00"
+      "home": "Roman Wiza",
+      "away": "Robert Szymik",
+      "hora_utc": "2026-11-28T22:30:00+00:00"
     },
     {
-      "event_id": "13517127",
-      "liga": "Setka Cup",
-      "home": "Volodymyr Korobko",
-      "away": "Ivan Fashchevskyi",
-      "hora_utc": "2026-11-28T01:15:00+00:00"
-    },
-    {
-      "event_id": "13515500",
-      "liga": "TT Elite Series",
-      "home": "Radoslaw Malinowski",
-      "away": "Szymon Brud",
-      "hora_utc": "2026-11-28T01:20:00+00:00"
-    },
-    {
-      "event_id": "13517238",
-      "liga": "Setka Cup",
-      "home": "Alexander Tuzhylin",
-      "away": "Evgeniy Pismenniy",
-      "hora_utc": "2026-11-28T01:25:00+00:00"
-    },
-    {
-      "event_id": "13516881",
-      "liga": "Setka Cup",
-      "home": "Denys Shcherbak",
-      "away": "Volodymyr Plishylo",
-      "hora_utc": "2026-11-28T01:30:00+00:00"
-    },
-    {
-      "event_id": "13513546",
-      "liga": "Czech Liga Pro",
-      "home": "Patrik Pycha",
-      "away": "Karel Brozhik",
-      "hora_utc": "2026-11-28T01:30:00+00:00"
-    },
-    {
-      "event_id": "13514342",
-      "liga": "Czech Liga Pro",
-      "home": "Lubor Sulava",
-      "away": "Miroslav Necas",
-      "hora_utc": "2026-11-28T01:30:00+00:00"
-    },
-    {
-      "event_id": "13514527",
-      "liga": "Czech Liga Pro",
-      "home": "Alexander Mikuska",
-      "away": "Marek Placek",
-      "hora_utc": "2026-11-28T01:30:00+00:00"
-    },
-    {
-      "event_id": "13518810",
-      "liga": "TT Elite Series",
-      "home": "Pawel Kurek",
-      "away": "Michal Paszkiewicz",
-      "hora_utc": "2026-11-28T01:35:00+00:00"
-    },
-    {
-      "event_id": "13517189",
-      "liga": "Setka Cup",
-      "home": "Maxim Marchuk",
-      "away": "Oleksandr Gomilko",
-      "hora_utc": "2026-11-28T01:35:00+00:00"
-    },
-    {
-      "event_id": "13515455",
-      "liga": "TT Elite Series",
-      "home": "Miroslaw Lewczuk",
-      "away": "Jacek Oracz",
-      "hora_utc": "2026-11-28T01:45:00+00:00"
-    },
-    {
-      "event_id": "13518802",
-      "liga": "TT Elite Series",
-      "home": "Bartosz Sulkowski",
-      "away": "Mateusz Woskowicz",
-      "hora_utc": "2026-11-28T01:45:00+00:00"
-    },
-    {
-      "event_id": "13517203",
-      "liga": "Setka Cup",
-      "home": "Volodymyr Dobrovolskyi",
-      "away": "Vladyslav Kovalchuk",
-      "hora_utc": "2026-11-28T01:45:00+00:00"
-    },
-    {
-      "event_id": "13517161",
-      "liga": "Setka Cup",
-      "home": "Roman Reznychenko",
-      "away": "Yevhen Masko",
-      "hora_utc": "2026-11-28T01:55:00+00:00"
-    },
-    {
-      "event_id": "13518704",
-      "liga": "TT Elite Series",
-      "home": "Robert Szymik",
-      "away": "Rafal Adach",
-      "hora_utc": "2026-11-28T02:00:00+00:00"
-    },
-    {
-      "event_id": "13517157",
-      "liga": "Setka Cup",
-      "home": "Ruslan Haiseniuk",
-      "away": "Ivan Romaniak",
-      "hora_utc": "2026-11-28T02:00:00+00:00"
-    },
-    {
-      "event_id": "13514008",
-      "liga": "Czech Liga Pro",
-      "home": "Vaclav Dolezal",
-      "away": "Jan Pleskot",
-      "hora_utc": "2026-11-28T02:00:00+00:00"
-    },
-    {
-      "event_id": "13514503",
-      "liga": "Czech Liga Pro",
-      "home": "Frantisek Briza",
-      "away": "Dmitro Parhomenko",
-      "hora_utc": "2026-11-28T02:00:00+00:00"
-    },
-    {
-      "event_id": "13519106",
-      "liga": "Czech Liga Pro",
-      "home": "Ales Bayer",
-      "away": "Petr Zmuda",
-      "hora_utc": "2026-11-28T02:00:00+00:00"
-    },
-    {
-      "event_id": "13516888",
-      "liga": "Setka Cup",
-      "home": "Dmytro Derevynskyi",
-      "away": "Vitalii Kobets",
-      "hora_utc": "2026-11-28T02:05:00+00:00"
-    },
-    {
-      "event_id": "13518807",
-      "liga": "TT Elite Series",
-      "home": "Radoslaw Malinowski",
-      "away": "Bartosz Sulkowski",
-      "hora_utc": "2026-11-28T02:10:00+00:00"
-    },
-    {
-      "event_id": "13516788",
-      "liga": "Setka Cup",
-      "home": "Volodymyr Korobko",
-      "away": "Denys Kantarevych",
-      "hora_utc": "2026-11-28T02:15:00+00:00"
-    },
-    {
-      "event_id": "13520099",
-      "liga": "TT Elite Series",
-      "home": "Mariusz Baron",
-      "away": "Fabian Sikora",
-      "hora_utc": "2026-11-28T02:25:00+00:00"
-    },
-    {
-      "event_id": "13517208",
-      "liga": "Setka Cup",
-      "home": "Valeriy Melnik",
-      "away": "Roman Cherevko",
-      "hora_utc": "2026-11-28T02:25:00+00:00"
-    },
-    {
-      "event_id": "13518742",
-      "liga": "TT Elite Series",
-      "home": "Mateusz Woskowicz",
-      "away": "Piotr Maruszak",
-      "hora_utc": "2026-11-28T02:30:00+00:00"
-    },
-    {
-      "event_id": "13517040",
-      "liga": "Setka Cup",
-      "home": "Oleh Napirko",
-      "away": "Nazar Kovalchuk",
-      "hora_utc": "2026-11-28T02:30:00+00:00"
-    },
-    {
-      "event_id": "13514402",
-      "liga": "Czech Liga Pro",
-      "home": "Miroslav Necas",
-      "away": "Rotislav Hasmanda",
-      "hora_utc": "2026-11-28T02:30:00+00:00"
-    },
-    {
-      "event_id": "13514748",
-      "liga": "Czech Liga Pro",
-      "home": "Karel Brozhik",
-      "away": "Marcel Pikous",
-      "hora_utc": "2026-11-28T02:30:00+00:00"
-    },
-    {
-      "event_id": "13514788",
-      "liga": "Czech Liga Pro",
-      "home": "Marek Placek",
-      "away": "Adam Svoboda",
-      "hora_utc": "2026-11-28T02:30:00+00:00"
-    },
-    {
-      "event_id": "13517167",
-      "liga": "Setka Cup",
-      "home": "Yan Krol",
-      "away": "Maxim Marchuk",
-      "hora_utc": "2026-11-28T02:35:00+00:00"
-    },
-    {
-      "event_id": "13518757",
-      "liga": "TT Elite Series",
-      "home": "Pawel Kurek",
-      "away": "Rafal Adach",
-      "hora_utc": "2026-11-28T02:45:00+00:00"
-    },
-    {
-      "event_id": "13517237",
-      "liga": "Setka Cup",
-      "home": "Andrii Kotiash",
-      "away": "Ivan Fashchevskyi",
-      "hora_utc": "2026-11-28T02:45:00+00:00"
-    },
-    {
-      "event_id": "13516789",
-      "liga": "Setka Cup",
-      "home": "Alexander Tuzhylin",
-      "away": "Roman Reznychenko",
-      "hora_utc": "2026-11-28T02:55:00+00:00"
-    },
-    {
-      "event_id": "13515454",
-      "liga": "TT Elite Series",
-      "home": "Miroslaw Lewczuk",
-      "away": "Miroslaw Warzecha",
-      "hora_utc": "2026-11-28T03:00:00+00:00"
-    },
-    {
-      "event_id": "13516796",
-      "liga": "Setka Cup",
-      "home": "Denys Shcherbak",
-      "away": "Ruslan Haiseniuk",
-      "hora_utc": "2026-11-28T03:00:00+00:00"
-    },
-    {
-      "event_id": "13514000",
-      "liga": "Czech Liga Pro",
-      "home": "Vaclav Dolezal",
-      "away": "Lubor Sulava",
-      "hora_utc": "2026-11-28T03:00:00+00:00"
-    },
-    {
-      "event_id": "13514141",
-      "liga": "Czech Liga Pro",
-      "home": "Ales Bayer",
-      "away": "Patrik Pycha",
-      "hora_utc": "2026-11-28T03:00:00+00:00"
-    },
-    {
-      "event_id": "13514144",
-      "liga": "Czech Liga Pro",
-      "home": "Frantisek Briza",
-      "away": "Alexander Mikuska",
-      "hora_utc": "2026-11-28T03:00:00+00:00"
-    },
-    {
-      "event_id": "13516896",
-      "liga": "Setka Cup",
-      "home": "Dmytro Derevynskyi",
-      "away": "Valentyn Lobas",
-      "hora_utc": "2026-11-28T03:05:00+00:00"
-    },
-    {
-      "event_id": "13520098",
-      "liga": "TT Elite Series",
-      "home": "Michal Paszkiewicz",
-      "away": "Fabian Sikora",
-      "hora_utc": "2026-11-28T03:10:00+00:00"
-    },
-    {
-      "event_id": "13517210",
-      "liga": "Setka Cup",
-      "home": "Volodymyr Dobrovolskyi",
-      "away": "Volodymyr Korobko",
-      "hora_utc": "2026-11-28T03:15:00+00:00"
-    },
-    {
-      "event_id": "13517183",
-      "liga": "Setka Cup",
-      "home": "Valeriy Melnik",
-      "away": "Evgeniy Pismenniy",
-      "hora_utc": "2026-11-28T03:25:00+00:00"
-    },
-    {
-      "event_id": "13516824",
-      "liga": "Setka Cup",
-      "home": "Volodymyr Plishylo",
-      "away": "Nazar Kovalchuk",
-      "hora_utc": "2026-11-28T03:30:00+00:00"
-    },
-    {
-      "event_id": "13514139",
-      "liga": "Czech Liga Pro",
-      "home": "Rotislav Hasmanda",
-      "away": "Jan Pleskot",
-      "hora_utc": "2026-11-28T03:30:00+00:00"
-    },
-    {
-      "event_id": "13514175",
-      "liga": "Czech Liga Pro",
-      "home": "Adam Svoboda",
-      "away": "Dmitro Parhomenko",
-      "hora_utc": "2026-11-28T03:30:00+00:00"
-    },
-    {
-      "event_id": "13519448",
-      "liga": "Czech Liga Pro",
-      "home": "Marcel Pikous",
-      "away": "Petr Zmuda",
-      "hora_utc": "2026-11-28T03:30:00+00:00"
-    },
-    {
-      "event_id": "13518814",
-      "liga": "TT Elite Series",
-      "home": "Robert Szymik",
-      "away": "Mariusz Baron",
-      "hora_utc": "2026-11-28T03:35:00+00:00"
-    },
-    {
-      "event_id": "13517174",
+      "event_id": "13521209",
       "liga": "Setka Cup",
       "home": "Oleksandr Gomilko",
-      "away": "Vitalii Kobets",
-      "hora_utc": "2026-11-28T03:35:00+00:00"
+      "away": "Kostiantyn Hrynenko",
+      "hora_utc": "2026-11-28T22:35:00+00:00"
     },
     {
-      "event_id": "13517178",
+      "event_id": "13524382",
+      "liga": "TT Elite Series",
+      "home": "Piotr Gesiarz",
+      "away": "Jakub Skorupa",
+      "hora_utc": "2026-11-28T22:45:00+00:00"
+    },
+    {
+      "event_id": "13521460",
       "liga": "Setka Cup",
-      "home": "Vladyslav Kovalchuk",
-      "away": "Ivan Fashchevskyi",
-      "hora_utc": "2026-11-28T03:45:00+00:00"
+      "home": "Bohdan Chaikovskyi",
+      "away": "Oleksii Rodin",
+      "hora_utc": "2026-11-28T22:45:00+00:00"
     },
     {
-      "event_id": "13517076",
+      "event_id": "13520623",
+      "liga": "TT Elite Series",
+      "home": "Piotr Maruszak",
+      "away": "Blazej Cioch",
+      "hora_utc": "2026-11-28T22:50:00+00:00"
+    },
+    {
+      "event_id": "13521235",
       "liga": "Setka Cup",
-      "home": "Yevhen Masko",
-      "away": "Roman Cherevko",
-      "hora_utc": "2026-11-28T03:55:00+00:00"
+      "home": "Yevhenii Kryvorotko",
+      "away": "Oleksandr Mishchenko",
+      "hora_utc": "2026-11-28T22:55:00+00:00"
     },
     {
-      "event_id": "13518856",
-      "liga": "TT Elite Series",
-      "home": "Grzegorz Felkel",
-      "away": "Krystian Kolodziej",
-      "hora_utc": "2026-11-28T04:00:00+00:00"
+      "event_id": "13519288",
+      "liga": "Czech Liga Pro",
+      "home": "Vaclav Nohejl 2005",
+      "away": "Milan Klement",
+      "hora_utc": "2026-11-28T23:00:00+00:00"
     },
     {
-      "event_id": "13518861",
-      "liga": "TT Elite Series",
-      "home": "Witold Buczynski",
-      "away": "Jakub Jesiek",
-      "hora_utc": "2026-11-28T04:00:00+00:00"
+      "event_id": "13519315",
+      "liga": "Czech Liga Pro",
+      "home": "David Mutl",
+      "away": "Daniel Cupec",
+      "hora_utc": "2026-11-28T23:00:00+00:00"
     },
     {
-      "event_id": "13519014",
-      "liga": "TT Elite Series",
-      "home": "Maciej Sinicki",
-      "away": "Adrian Myszewski",
-      "hora_utc": "2026-11-28T04:00:00+00:00"
+      "event_id": "13519353",
+      "liga": "Czech Liga Pro",
+      "home": "Patrik Pycha",
+      "away": "Vladimir Postelt",
+      "hora_utc": "2026-11-28T23:00:00+00:00"
     },
     {
-      "event_id": "13519159",
-      "liga": "TT Elite Series",
-      "home": "Adam Linek",
-      "away": "Arkadiusz Mugowski",
-      "hora_utc": "2026-11-28T04:00:00+00:00"
-    },
-    {
-      "event_id": "13516973",
+      "event_id": "13520930",
       "liga": "Setka Cup",
-      "home": "Ivan Romaniak",
-      "away": "Oleh Napirko",
-      "hora_utc": "2026-11-28T04:00:00+00:00"
+      "home": "Dmytro Derevynskyi",
+      "away": "Yan Krol",
+      "hora_utc": "2026-11-28T23:05:00+00:00"
     },
     {
-      "event_id": "13517275",
+      "event_id": "13520491",
+      "liga": "TT Elite Series",
+      "home": "Mateusz Woskowicz",
+      "away": "Karol Sulkowski",
+      "hora_utc": "2026-11-28T23:10:00+00:00"
+    },
+    {
+      "event_id": "13525031",
+      "liga": "TT Elite Series",
+      "home": "Dariusz Maszczynski",
+      "away": "Mateusz Baran",
+      "hora_utc": "2026-11-28T23:10:00+00:00"
+    },
+    {
+      "event_id": "13521156",
+      "liga": "Setka Cup",
+      "home": "Oleksandr Pohonov",
+      "away": "Ihor Sukovatyi",
+      "hora_utc": "2026-11-28T23:15:00+00:00"
+    },
+    {
+      "event_id": "13521616",
+      "liga": "TT Elite Series",
+      "home": "Jakub Nowak",
+      "away": "Robert Szymik",
+      "hora_utc": "2026-11-28T23:20:00+00:00"
+    },
+    {
+      "event_id": "13521188",
+      "liga": "Setka Cup",
+      "home": "Pavel Plakushchyi",
+      "away": "Oleg Gavryshko",
+      "hora_utc": "2026-11-28T23:25:00+00:00"
+    },
+    {
+      "event_id": "13519325",
+      "liga": "Czech Liga Pro",
+      "home": "Vladimir Cermak",
+      "away": "Tomas Kulhanek",
+      "hora_utc": "2026-11-28T23:30:00+00:00"
+    },
+    {
+      "event_id": "13519470",
+      "liga": "Czech Liga Pro",
+      "home": "Radim Urbaniec",
+      "away": "Martin Sychra",
+      "hora_utc": "2026-11-28T23:30:00+00:00"
+    },
+    {
+      "event_id": "13519534",
+      "liga": "Czech Liga Pro",
+      "home": "Vojtech Stach",
+      "away": "Josef Pantak",
+      "hora_utc": "2026-11-28T23:30:00+00:00"
+    },
+    {
+      "event_id": "13520490",
+      "liga": "TT Elite Series",
+      "home": "Blazej Cioch",
+      "away": "Mateusz Woskowicz",
+      "hora_utc": "2026-11-28T23:35:00+00:00"
+    },
+    {
+      "event_id": "13524911",
+      "liga": "TT Elite Series",
+      "home": "Jakub Skorupa",
+      "away": "Krzysztof Malcher",
+      "hora_utc": "2026-11-28T23:35:00+00:00"
+    },
+    {
+      "event_id": "13521655",
+      "liga": "Setka Cup",
+      "home": "Valentyn Lobas",
+      "away": "Kostiantyn Hrynenko",
+      "hora_utc": "2026-11-28T23:35:00+00:00"
+    },
+    {
+      "event_id": "13520093",
+      "liga": "TT Elite Series",
+      "home": "Rafal Adach",
+      "away": "Grzegorz Sawicki",
+      "hora_utc": "2026-11-28T23:40:00+00:00"
+    },
+    {
+      "event_id": "13521166",
+      "liga": "Setka Cup",
+      "home": "Vitaliy Zharskiy",
+      "away": "Dmytro Shchegelskyi",
+      "hora_utc": "2026-11-28T23:45:00+00:00"
+    },
+    {
+      "event_id": "13520396",
+      "liga": "TT Elite Series",
+      "home": "Bartosz Sulkowski",
+      "away": "Karol Sulkowski",
+      "hora_utc": "2026-11-28T23:55:00+00:00"
+    },
+    {
+      "event_id": "13524632",
+      "liga": "TT Elite Series",
+      "home": "Piotr Gesiarz",
+      "away": "Mateusz Karpiuk",
+      "hora_utc": "2026-11-28T23:55:00+00:00"
+    },
+    {
+      "event_id": "13521364",
+      "liga": "Setka Cup",
+      "home": "Oleksandr Dukhovenko",
+      "away": "Oleksandr Mishchenko",
+      "hora_utc": "2026-11-28T23:55:00+00:00"
+    },
+    {
+      "event_id": "13519419",
+      "liga": "Czech Liga Pro",
+      "home": "Vladimir Postelt",
+      "away": "Daniel Tuma",
+      "hora_utc": "2026-11-29T00:00:00+00:00"
+    },
+    {
+      "event_id": "13519445",
+      "liga": "Czech Liga Pro",
+      "home": "Daniel Cupec",
+      "away": "Jiri Grohsgott",
+      "hora_utc": "2026-11-29T00:00:00+00:00"
+    },
+    {
+      "event_id": "13519481",
+      "liga": "Czech Liga Pro",
+      "home": "Milan Klement",
+      "away": "Martin Skakal",
+      "hora_utc": "2026-11-29T00:00:00+00:00"
+    },
+    {
+      "event_id": "13521009",
       "liga": "Setka Cup",
       "home": "Yan Krol",
-      "away": "Dmytro Derevynskyi",
-      "hora_utc": "2026-11-28T04:05:00+00:00"
+      "away": "Maxim Marchuk",
+      "hora_utc": "2026-11-29T00:05:00+00:00"
     },
     {
-      "event_id": "13519899",
-      "liga": "TT Elite Series",
-      "home": "Milosz Cesarz",
-      "away": "Wojciech Urban",
-      "hora_utc": "2026-11-28T04:10:00+00:00"
-    },
-    {
-      "event_id": "13517241",
+      "event_id": "13521287",
       "liga": "Setka Cup",
-      "home": "Denys Kantarevych",
-      "away": "Andrii Kotiash",
-      "hora_utc": "2026-11-28T04:15:00+00:00"
+      "home": "Bohdan Chaikovskyi",
+      "away": "Oleksandr Pohonov",
+      "hora_utc": "2026-11-29T00:15:00+00:00"
     },
     {
-      "event_id": "13518889",
+      "event_id": "13520489",
       "liga": "TT Elite Series",
-      "home": "Bartosz Czerwinski",
-      "away": "Igor Dabrowski",
-      "hora_utc": "2026-11-28T04:20:00+00:00"
+      "home": "Piotr Maruszak",
+      "away": "Mateusz Woskowicz",
+      "hora_utc": "2026-11-29T00:20:00+00:00"
     },
     {
-      "event_id": "13518853",
+      "event_id": "13524910",
       "liga": "TT Elite Series",
-      "home": "Michal Murawski",
-      "away": "Jan Zandecki",
-      "hora_utc": "2026-11-28T04:25:00+00:00"
+      "home": "Mateusz Baran",
+      "away": "Krzysztof Malcher",
+      "hora_utc": "2026-11-29T00:20:00+00:00"
     },
     {
-      "event_id": "13518888",
-      "liga": "TT Elite Series",
-      "home": "Tadeusz Piotrowski",
-      "away": "Jaroslaw Rolak",
-      "hora_utc": "2026-11-28T04:25:00+00:00"
+      "event_id": "13520895",
+      "liga": "Setka Cup",
+      "home": "Oleg Gavryshko",
+      "away": "Artem Chepurnyi",
+      "hora_utc": "2026-11-29T00:25:00+00:00"
     },
     {
-      "event_id": "13518989",
+      "event_id": "13521615",
       "liga": "TT Elite Series",
       "home": "Robert Szymik",
-      "away": "Wojciech Wojtaszczyk",
-      "hora_utc": "2026-11-28T04:25:00+00:00"
+      "away": "Grzegorz Sawicki",
+      "hora_utc": "2026-11-29T00:30:00+00:00"
     },
     {
-      "event_id": "13516777",
+      "event_id": "13519304",
+      "liga": "Czech Liga Pro",
+      "home": "Patrik Pycha",
+      "away": "Vladimir Cermak",
+      "hora_utc": "2026-11-29T00:30:00+00:00"
+    },
+    {
+      "event_id": "13519360",
+      "liga": "Czech Liga Pro",
+      "home": "Vaclav Nohejl 2005",
+      "away": "Radim Urbaniec",
+      "hora_utc": "2026-11-29T00:30:00+00:00"
+    },
+    {
+      "event_id": "13519883",
+      "liga": "Czech Liga Pro",
+      "home": "David Mutl",
+      "away": "Vojtech Stach",
+      "hora_utc": "2026-11-29T00:30:00+00:00"
+    },
+    {
+      "event_id": "13521185",
       "liga": "Setka Cup",
-      "home": "Alexander Tuzhylin",
-      "away": "Valeriy Melnik",
-      "hora_utc": "2026-11-28T04:25:00+00:00"
+      "home": "Oleksandr Gomilko",
+      "away": "Dmytro Derevynskyi",
+      "hora_utc": "2026-11-29T00:35:00+00:00"
     },
     {
-      "event_id": "13519102",
+      "event_id": "13520395",
       "liga": "TT Elite Series",
-      "home": "Wojciech Pytlas",
-      "away": "Pawel Adamus",
-      "hora_utc": "2026-11-28T04:35:00+00:00"
+      "home": "Bartosz Sulkowski",
+      "away": "Blazej Cioch",
+      "hora_utc": "2026-11-29T00:45:00+00:00"
     },
     {
-      "event_id": "13516983",
+      "event_id": "13524490",
+      "liga": "TT Elite Series",
+      "home": "Dariusz Maszczynski",
+      "away": "Piotr Gesiarz",
+      "hora_utc": "2026-11-29T00:45:00+00:00"
+    },
+    {
+      "event_id": "13521165",
       "liga": "Setka Cup",
-      "home": "Maxim Marchuk",
-      "away": "Vitalii Kobets",
-      "hora_utc": "2026-11-28T04:35:00+00:00"
+      "home": "Dmytro Shchegelskyi",
+      "away": "Oleksii Rodin",
+      "hora_utc": "2026-11-29T00:45:00+00:00"
     },
     {
-      "event_id": "13519541",
+      "event_id": "13521106",
+      "liga": "Setka Cup",
+      "home": "Yevhenii Kryvorotko",
+      "away": "Pavel Plakushchyi",
+      "hora_utc": "2026-11-29T00:55:00+00:00"
+    },
+    {
+      "event_id": "13519319",
+      "liga": "Czech Liga Pro",
+      "home": "Daniel Tuma",
+      "away": "Tomas Kulhanek",
+      "hora_utc": "2026-11-29T01:00:00+00:00"
+    },
+    {
+      "event_id": "13519430",
+      "liga": "Czech Liga Pro",
+      "home": "Jiri Grohsgott",
+      "away": "Josef Pantak",
+      "hora_utc": "2026-11-29T01:00:00+00:00"
+    },
+    {
+      "event_id": "13519584",
+      "liga": "Czech Liga Pro",
+      "home": "Martin Skakal",
+      "away": "Martin Sychra",
+      "hora_utc": "2026-11-29T01:00:00+00:00"
+    },
+    {
+      "event_id": "13521392",
+      "liga": "Setka Cup",
+      "home": "Valentyn Lobas",
+      "away": "Yan Krol",
+      "hora_utc": "2026-11-29T01:05:00+00:00"
+    },
+    {
+      "event_id": "13520394",
       "liga": "TT Elite Series",
-      "home": "Milosz Piecowski",
-      "away": "Dariusz Wrobel",
-      "hora_utc": "2026-11-28T04:40:00+00:00"
+      "home": "Piotr Maruszak",
+      "away": "Bartosz Sulkowski",
+      "hora_utc": "2026-11-29T01:10:00+00:00"
     },
     {
-      "event_id": "13518936",
+      "event_id": "13524614",
+      "liga": "TT Elite Series",
+      "home": "Jakub Skorupa",
+      "away": "Mateusz Karpiuk",
+      "hora_utc": "2026-11-29T01:10:00+00:00"
+    },
+    {
+      "event_id": "13521203",
+      "liga": "Setka Cup",
+      "home": "Vitaliy Zharskiy",
+      "away": "Ihor Sukovatyi",
+      "hora_utc": "2026-11-29T01:15:00+00:00"
+    },
+    {
+      "event_id": "13520092",
+      "liga": "TT Elite Series",
+      "home": "Rafal Adach",
+      "away": "Roman Wiza",
+      "hora_utc": "2026-11-29T01:20:00+00:00"
+    },
+    {
+      "event_id": "13521148",
+      "liga": "Setka Cup",
+      "home": "Oleksandr Dukhovenko",
+      "away": "Oleg Gavryshko",
+      "hora_utc": "2026-11-29T01:25:00+00:00"
+    },
+    {
+      "event_id": "13519278",
+      "liga": "Czech Liga Pro",
+      "home": "Daniel Cupec",
+      "away": "Vojtech Stach",
+      "hora_utc": "2026-11-29T01:30:00+00:00"
+    },
+    {
+      "event_id": "13519294",
+      "liga": "Czech Liga Pro",
+      "home": "Milan Klement",
+      "away": "Radim Urbaniec",
+      "hora_utc": "2026-11-29T01:30:00+00:00"
+    },
+    {
+      "event_id": "13519377",
+      "liga": "Czech Liga Pro",
+      "home": "Vladimir Postelt",
+      "away": "Vladimir Cermak",
+      "hora_utc": "2026-11-29T01:30:00+00:00"
+    },
+    {
+      "event_id": "13524562",
+      "liga": "TT Elite Series",
+      "home": "Blazej Cioch",
+      "away": "Karol Sulkowski",
+      "hora_utc": "2026-11-29T01:35:00+00:00"
+    },
+    {
+      "event_id": "13524595",
+      "liga": "TT Elite Series",
+      "home": "Mateusz Baran",
+      "away": "Piotr Gesiarz",
+      "hora_utc": "2026-11-29T01:35:00+00:00"
+    },
+    {
+      "event_id": "13520982",
+      "liga": "Setka Cup",
+      "home": "Dmytro Derevynskyi",
+      "away": "Kostiantyn Hrynenko",
+      "hora_utc": "2026-11-29T01:35:00+00:00"
+    },
+    {
+      "event_id": "13521614",
+      "liga": "TT Elite Series",
+      "home": "Robert Szymik",
+      "away": "Jakub Nowak",
+      "hora_utc": "2026-11-29T01:45:00+00:00"
+    },
+    {
+      "event_id": "13521241",
+      "liga": "Setka Cup",
+      "home": "Bohdan Chaikovskyi",
+      "away": "Dmytro Shchegelskyi",
+      "hora_utc": "2026-11-29T01:45:00+00:00"
+    },
+    {
+      "event_id": "13521202",
+      "liga": "Setka Cup",
+      "home": "Pavel Plakushchyi",
+      "away": "Oleksandr Mishchenko",
+      "hora_utc": "2026-11-29T01:55:00+00:00"
+    },
+    {
+      "event_id": "13524909",
+      "liga": "TT Elite Series",
+      "home": "Dariusz Maszczynski",
+      "away": "Jakub Skorupa",
+      "hora_utc": "2026-11-29T02:00:00+00:00"
+    },
+    {
+      "event_id": "13519289",
+      "liga": "Czech Liga Pro",
+      "home": "Martin Sychra",
+      "away": "Vaclav Nohejl 2005",
+      "hora_utc": "2026-11-29T02:00:00+00:00"
+    },
+    {
+      "event_id": "13519459",
+      "liga": "Czech Liga Pro",
+      "home": "Josef Pantak",
+      "away": "David Mutl",
+      "hora_utc": "2026-11-29T02:00:00+00:00"
+    },
+    {
+      "event_id": "13519463",
+      "liga": "Czech Liga Pro",
+      "home": "Tomas Kulhanek",
+      "away": "Patrik Pycha",
+      "hora_utc": "2026-11-29T02:00:00+00:00"
+    },
+    {
+      "event_id": "13520926",
+      "liga": "Setka Cup",
+      "home": "Oleksandr Gomilko",
+      "away": "Maxim Marchuk",
+      "hora_utc": "2026-11-29T02:05:00+00:00"
+    },
+    {
+      "event_id": "13521143",
+      "liga": "Setka Cup",
+      "home": "Vitaliy Zharskiy",
+      "away": "Oleksandr Pohonov",
+      "hora_utc": "2026-11-29T02:15:00+00:00"
+    },
+    {
+      "event_id": "13524908",
+      "liga": "TT Elite Series",
+      "home": "Mateusz Karpiuk",
+      "away": "Krzysztof Malcher",
+      "hora_utc": "2026-11-29T02:25:00+00:00"
+    },
+    {
+      "event_id": "13520952",
+      "liga": "Setka Cup",
+      "home": "Yevhenii Kryvorotko",
+      "away": "Artem Chepurnyi",
+      "hora_utc": "2026-11-29T02:25:00+00:00"
+    },
+    {
+      "event_id": "13520091",
+      "liga": "TT Elite Series",
+      "home": "Rafal Adach",
+      "away": "Mateusz Sikon",
+      "hora_utc": "2026-11-29T02:30:00+00:00"
+    },
+    {
+      "event_id": "13519261",
+      "liga": "Czech Liga Pro",
+      "home": "Vladimir Cermak",
+      "away": "Daniel Tuma",
+      "hora_utc": "2026-11-29T02:30:00+00:00"
+    },
+    {
+      "event_id": "13519280",
+      "liga": "Czech Liga Pro",
+      "home": "Vojtech Stach",
+      "away": "Jiri Grohsgott",
+      "hora_utc": "2026-11-29T02:30:00+00:00"
+    },
+    {
+      "event_id": "13519464",
+      "liga": "Czech Liga Pro",
+      "home": "Radim Urbaniec",
+      "away": "Martin Skakal",
+      "hora_utc": "2026-11-29T02:30:00+00:00"
+    },
+    {
+      "event_id": "13521041",
+      "liga": "Setka Cup",
+      "home": "Valentyn Lobas",
+      "away": "Dmytro Derevynskyi",
+      "hora_utc": "2026-11-29T02:35:00+00:00"
+    },
+    {
+      "event_id": "13524571",
+      "liga": "TT Elite Series",
+      "home": "Mateusz Baran",
+      "away": "Jakub Skorupa",
+      "hora_utc": "2026-11-29T02:45:00+00:00"
+    },
+    {
+      "event_id": "13521192",
+      "liga": "Setka Cup",
+      "home": "Oleksii Rodin",
+      "away": "Ihor Sukovatyi",
+      "hora_utc": "2026-11-29T02:45:00+00:00"
+    },
+    {
+      "event_id": "13520929",
+      "liga": "Setka Cup",
+      "home": "Oleksandr Dukhovenko",
+      "away": "Pavel Plakushchyi",
+      "hora_utc": "2026-11-29T02:55:00+00:00"
+    },
+    {
+      "event_id": "13519329",
+      "liga": "Czech Liga Pro",
+      "home": "Josef Pantak",
+      "away": "Daniel Cupec",
+      "hora_utc": "2026-11-29T03:00:00+00:00"
+    },
+    {
+      "event_id": "13519465",
+      "liga": "Czech Liga Pro",
+      "home": "Tomas Kulhanek",
+      "away": "Vladimir Postelt",
+      "hora_utc": "2026-11-29T03:00:00+00:00"
+    },
+    {
+      "event_id": "13519819",
+      "liga": "Czech Liga Pro",
+      "home": "Martin Sychra",
+      "away": "Milan Klement",
+      "hora_utc": "2026-11-29T03:00:00+00:00"
+    },
+    {
+      "event_id": "13521485",
+      "liga": "Setka Cup",
+      "home": "Oleksandr Gomilko",
+      "away": "Yan Krol",
+      "hora_utc": "2026-11-29T03:05:00+00:00"
+    },
+    {
+      "event_id": "13524604",
+      "liga": "TT Elite Series",
+      "home": "Piotr Gesiarz",
+      "away": "Krzysztof Malcher",
+      "hora_utc": "2026-11-29T03:10:00+00:00"
+    },
+    {
+      "event_id": "13520934",
+      "liga": "Setka Cup",
+      "home": "Bohdan Chaikovskyi",
+      "away": "Vitaliy Zharskiy",
+      "hora_utc": "2026-11-29T03:15:00+00:00"
+    },
+    {
+      "event_id": "13520090",
+      "liga": "TT Elite Series",
+      "home": "Robert Szymik",
+      "away": "Rafal Adach",
+      "hora_utc": "2026-11-29T03:20:00+00:00"
+    },
+    {
+      "event_id": "13521194",
+      "liga": "Setka Cup",
+      "home": "Yevhenii Kryvorotko",
+      "away": "Oleg Gavryshko",
+      "hora_utc": "2026-11-29T03:25:00+00:00"
+    },
+    {
+      "event_id": "13519299",
+      "liga": "Czech Liga Pro",
+      "home": "Jiri Grohsgott",
+      "away": "David Mutl",
+      "hora_utc": "2026-11-29T03:30:00+00:00"
+    },
+    {
+      "event_id": "13519303",
+      "liga": "Czech Liga Pro",
+      "home": "Daniel Tuma",
+      "away": "Patrik Pycha",
+      "hora_utc": "2026-11-29T03:30:00+00:00"
+    },
+    {
+      "event_id": "13519323",
+      "liga": "Czech Liga Pro",
+      "home": "Martin Skakal",
+      "away": "Vaclav Nohejl 2005",
+      "hora_utc": "2026-11-29T03:30:00+00:00"
+    },
+    {
+      "event_id": "13525030",
+      "liga": "TT Elite Series",
+      "home": "Dariusz Maszczynski",
+      "away": "Mateusz Karpiuk",
+      "hora_utc": "2026-11-29T03:35:00+00:00"
+    },
+    {
+      "event_id": "13521234",
+      "liga": "Setka Cup",
+      "home": "Kostiantyn Hrynenko",
+      "away": "Maxim Marchuk",
+      "hora_utc": "2026-11-29T03:35:00+00:00"
+    },
+    {
+      "event_id": "13520892",
+      "liga": "Setka Cup",
+      "home": "Dmytro Shchegelskyi",
+      "away": "Ihor Sukovatyi",
+      "hora_utc": "2026-11-29T03:45:00+00:00"
+    },
+    {
+      "event_id": "13521019",
+      "liga": "Setka Cup",
+      "home": "Oleksandr Mishchenko",
+      "away": "Artem Chepurnyi",
+      "hora_utc": "2026-11-29T03:55:00+00:00"
+    },
+    {
+      "event_id": "13523355",
+      "liga": "TT Elite Series",
+      "home": "Lukasz Oracz",
+      "away": "Igor Szymanski",
+      "hora_utc": "2026-11-29T04:00:00+00:00"
+    },
+    {
+      "event_id": "13524593",
       "liga": "TT Elite Series",
       "home": "Filip Mlynarski",
-      "away": "Marcin Jadczyk",
-      "hora_utc": "2026-11-28T04:45:00+00:00"
+      "away": "Jan Zandecki",
+      "hora_utc": "2026-11-29T04:00:00+00:00"
     },
     {
-      "event_id": "13519013",
+      "event_id": "13525465",
       "liga": "TT Elite Series",
-      "home": "Sebastian Szostok",
-      "away": "Piotr Goniowski",
-      "hora_utc": "2026-11-28T04:50:00+00:00"
+      "home": "Kacper Makowski",
+      "away": "Maciej Sinicki",
+      "hora_utc": "2026-11-29T04:00:00+00:00"
     },
     {
-      "event_id": "13519853",
+      "event_id": "13525500",
       "liga": "TT Elite Series",
-      "home": "Miroslaw Piecowski",
-      "away": "Kacper Makowski",
-      "hora_utc": "2026-11-28T04:50:00+00:00"
+      "home": "Tadeusz Piotrowski",
+      "away": "Karol Kufel",
+      "hora_utc": "2026-11-29T04:00:00+00:00"
     },
     {
-      "event_id": "13517177",
-      "liga": "Setka Cup",
-      "home": "Roman Reznychenko",
-      "away": "Roman Cherevko",
-      "hora_utc": "2026-11-28T04:55:00+00:00"
+      "event_id": "13520089",
+      "liga": "TT Elite Series",
+      "home": "Jakub Nowak",
+      "away": "Rafal Adach",
+      "hora_utc": "2026-11-29T04:05:00+00:00"
     },
     {
-      "event_id": "13517171",
+      "event_id": "13521084",
       "liga": "Setka Cup",
       "home": "Valentyn Lobas",
       "away": "Oleksandr Gomilko",
-      "hora_utc": "2026-11-28T05:05:00+00:00"
+      "hora_utc": "2026-11-29T04:05:00+00:00"
     },
     {
-      "event_id": "13519019",
-      "liga": "Czech Liga Pro",
-      "home": "David Heczko",
-      "away": "Radomir Vavrecka",
-      "hora_utc": "2026-11-28T07:00:00+00:00"
+      "event_id": "13524874",
+      "liga": "TT Elite Series",
+      "home": "Piotr Goniowski",
+      "away": "Waldemar Jozala",
+      "hora_utc": "2026-11-29T04:10:00+00:00"
     },
     {
-      "event_id": "13519287",
-      "liga": "Czech Liga Pro",
-      "home": "Andrii Tkachenko",
-      "away": "Jaroslav Strnad 1961",
-      "hora_utc": "2026-11-28T07:00:00+00:00"
+      "event_id": "13520909",
+      "liga": "Setka Cup",
+      "home": "Oleksandr Pohonov",
+      "away": "Oleksii Rodin",
+      "hora_utc": "2026-11-29T04:15:00+00:00"
     },
     {
-      "event_id": "13519290",
-      "liga": "Czech Liga Pro",
-      "home": "Jiri Grohsgott",
-      "away": "Ladislav Novotny",
-      "hora_utc": "2026-11-28T07:00:00+00:00"
+      "event_id": "13523235",
+      "liga": "TT Elite Series",
+      "home": "Dominik Solilo",
+      "away": "Bartlomiej Mleczko",
+      "hora_utc": "2026-11-29T04:20:00+00:00"
     },
     {
-      "event_id": "13519364",
-      "liga": "Czech Liga Pro",
-      "home": "Viktor Vejvoda",
-      "away": "Radim Urbaniec",
-      "hora_utc": "2026-11-28T07:00:00+00:00"
+      "event_id": "13523087",
+      "liga": "TT Elite Series",
+      "home": "Mariusz Adamus",
+      "away": "Wojciech Wojtaszczyk",
+      "hora_utc": "2026-11-29T04:25:00+00:00"
     },
     {
-      "event_id": "13519433",
-      "liga": "Czech Liga Pro",
-      "home": "Patrik Hanel",
-      "away": "Ivo Taichman",
-      "hora_utc": "2026-11-28T07:00:00+00:00"
+      "event_id": "13523088",
+      "liga": "TT Elite Series",
+      "home": "Michal Durda",
+      "away": "Filip Jablonski",
+      "hora_utc": "2026-11-29T04:25:00+00:00"
     },
     {
-      "event_id": "13521658",
-      "liga": "TT Cup",
-      "home": "Radek Neterda",
-      "away": "Martin Chmelicek",
-      "hora_utc": "2026-11-28T07:05:00+00:00"
+      "event_id": "13521059",
+      "liga": "Setka Cup",
+      "home": "Oleksandr Dukhovenko",
+      "away": "Yevhenii Kryvorotko",
+      "hora_utc": "2026-11-29T04:25:00+00:00"
     },
     {
-      "event_id": "13521505",
-      "liga": "TT Cup",
-      "home": "Patrik Jokiel",
-      "away": "Lukas Krupnik Jr",
-      "hora_utc": "2026-11-28T07:10:00+00:00"
+      "event_id": "13521078",
+      "liga": "Setka Cup",
+      "home": "Dmytro Derevynskyi",
+      "away": "Maxim Marchuk",
+      "hora_utc": "2026-11-29T04:35:00+00:00"
     },
     {
-      "event_id": "13518911",
-      "liga": "Czech Liga Pro",
-      "home": "Leos Havrda",
-      "away": "Jiri Svec",
-      "hora_utc": "2026-11-28T07:30:00+00:00"
+      "event_id": "13521193",
+      "liga": "Setka Cup",
+      "home": "Pavel Plakushchyi",
+      "away": "Artem Chepurnyi",
+      "hora_utc": "2026-11-29T04:55:00+00:00"
     },
     {
-      "event_id": "13518981",
-      "liga": "Czech Liga Pro",
-      "home": "Dalimil Machander",
-      "away": "Jakub Levicky",
-      "hora_utc": "2026-11-28T07:30:00+00:00"
+      "event_id": "13520978",
+      "liga": "Setka Cup",
+      "home": "Yan Krol",
+      "away": "Kostiantyn Hrynenko",
+      "hora_utc": "2026-11-29T05:05:00+00:00"
     },
     {
-      "event_id": "13519431",
-      "liga": "Czech Liga Pro",
-      "home": "Frantisek Pusch",
-      "away": "Petr Saleny",
-      "hora_utc": "2026-11-28T07:30:00+00:00"
+      "event_id": "13521015",
+      "liga": "Setka Cup",
+      "home": "Oleg Gavryshko",
+      "away": "Oleksandr Mishchenko",
+      "hora_utc": "2026-11-29T05:25:00+00:00"
     },
     {
-      "event_id": "13519447",
+      "event_id": "13525823",
+      "liga": "Setka Cup",
+      "home": "Vasil Salivonchyk",
+      "away": "Mykolay Treschetka",
+      "hora_utc": "2026-11-29T05:25:00+00:00"
+    },
+    {
+      "event_id": "13525997",
+      "liga": "Setka Cup",
+      "home": "Volodymyr Tatarnykov",
+      "away": "Dmitro Kuzmenko",
+      "hora_utc": "2026-11-29T05:30:00+00:00"
+    },
+    {
+      "event_id": "13526127",
+      "liga": "Setka Cup",
+      "home": "Oleksandr Blashkun",
+      "away": "Yevhenii Holoborodko",
+      "hora_utc": "2026-11-29T05:30:00+00:00"
+    },
+    {
+      "event_id": "13525863",
+      "liga": "Setka Cup",
+      "home": "Volodymyr Plishylo",
+      "away": "Ivan Romaniak",
+      "hora_utc": "2026-11-29T05:35:00+00:00"
+    },
+    {
+      "event_id": "13523420",
       "liga": "Czech Liga Pro",
       "home": "Petr Hejl Jnr",
-      "away": "Vitezslav Bosak",
-      "hora_utc": "2026-11-28T07:30:00+00:00"
+      "away": "Ivo Taichman",
+      "hora_utc": "2026-11-29T07:00:00+00:00"
     },
     {
-      "event_id": "13519451",
+      "event_id": "13523637",
       "liga": "Czech Liga Pro",
-      "home": "Milan Vrabec",
-      "away": "Daniel Cupec",
-      "hora_utc": "2026-11-28T07:30:00+00:00"
+      "home": "Michal Regner",
+      "away": "Jiri Louda",
+      "hora_utc": "2026-11-29T07:00:00+00:00"
     },
     {
-      "event_id": "13521504",
+      "event_id": "13523652",
+      "liga": "Czech Liga Pro",
+      "home": "Pavel Chovanec",
+      "away": "Roman Guliak",
+      "hora_utc": "2026-11-29T07:00:00+00:00"
+    },
+    {
+      "event_id": "13523716",
+      "liga": "Czech Liga Pro",
+      "home": "Jan Mecl Jr",
+      "away": "Ales Barton",
+      "hora_utc": "2026-11-29T07:00:00+00:00"
+    },
+    {
+      "event_id": "13523774",
+      "liga": "Czech Liga Pro",
+      "home": "Miroslav Barta",
+      "away": "Lubor Sulava",
+      "hora_utc": "2026-11-29T07:00:00+00:00"
+    },
+    {
+      "event_id": "13526178",
       "liga": "TT Cup",
-      "home": "Milan Flesar",
-      "away": "Simon Mezlik",
-      "hora_utc": "2026-11-28T07:35:00+00:00"
+      "home": "Vojtech Koutnik",
+      "away": "Ondrej Knazik",
+      "hora_utc": "2026-11-29T07:20:00+00:00"
     },
     {
-      "event_id": "13521736",
-      "liga": "TT Cup",
-      "home": "Anton Veliiev",
-      "away": "Michal Moravec",
-      "hora_utc": "2026-11-28T07:45:00+00:00"
-    },
-    {
-      "event_id": "13519017",
-      "liga": "Czech Liga Pro",
-      "home": "Radomir Vavrecka",
-      "away": "Dalimil Machander",
-      "hora_utc": "2026-11-28T08:00:00+00:00"
-    },
-    {
-      "event_id": "13519284",
-      "liga": "Czech Liga Pro",
-      "home": "Jaroslav Strnad 1961",
-      "away": "Milan Vrabec",
-      "hora_utc": "2026-11-28T08:00:00+00:00"
-    },
-    {
-      "event_id": "13519462",
-      "liga": "Czech Liga Pro",
-      "home": "Radim Urbaniec",
-      "away": "Frantisek Pusch",
-      "hora_utc": "2026-11-28T08:00:00+00:00"
-    },
-    {
-      "event_id": "13519522",
-      "liga": "Czech Liga Pro",
-      "home": "Ladislav Novotny",
-      "away": "Leos Havrda",
-      "hora_utc": "2026-11-28T08:00:00+00:00"
-    },
-    {
-      "event_id": "13519609",
-      "liga": "Czech Liga Pro",
-      "home": "Ivo Taichman",
-      "away": "Petr Hejl Jnr",
-      "hora_utc": "2026-11-28T08:00:00+00:00"
-    },
-    {
-      "event_id": "13518912",
-      "liga": "Czech Liga Pro",
-      "home": "Jiri Svec",
-      "away": "Jiri Grohsgott",
-      "hora_utc": "2026-11-28T08:30:00+00:00"
-    },
-    {
-      "event_id": "13519411",
+      "event_id": "13523419",
       "liga": "Czech Liga Pro",
       "home": "Vitezslav Bosak",
+      "away": "Milan Jasek",
+      "hora_utc": "2026-11-29T07:30:00+00:00"
+    },
+    {
+      "event_id": "13523573",
+      "liga": "Czech Liga Pro",
+      "home": "Richard Wagner",
+      "away": "Jan Simecek",
+      "hora_utc": "2026-11-29T07:30:00+00:00"
+    },
+    {
+      "event_id": "13523605",
+      "liga": "Czech Liga Pro",
+      "home": "Patrik Hanel",
+      "away": "Miroslav Kowolowski",
+      "hora_utc": "2026-11-29T07:30:00+00:00"
+    },
+    {
+      "event_id": "13523647",
+      "liga": "Czech Liga Pro",
+      "home": "Ladislav Havel 1956",
+      "away": "Michal Syroha",
+      "hora_utc": "2026-11-29T07:30:00+00:00"
+    },
+    {
+      "event_id": "13523782",
+      "liga": "Czech Liga Pro",
+      "home": "Adam Brazda",
+      "away": "Marcel Pikous",
+      "hora_utc": "2026-11-29T07:30:00+00:00"
+    },
+    {
+      "event_id": "13523649",
+      "liga": "Czech Liga Pro",
+      "home": "Roman Guliak",
+      "away": "Vitezslav Bosak",
+      "hora_utc": "2026-11-29T08:00:00+00:00"
+    },
+    {
+      "event_id": "13524817",
+      "liga": "Czech Liga Pro",
+      "home": "Jiri Louda",
+      "away": "Adam Brazda",
+      "hora_utc": "2026-11-29T08:00:00+00:00"
+    },
+    {
+      "event_id": "13524864",
+      "liga": "Czech Liga Pro",
+      "home": "Ivo Taichman",
       "away": "Patrik Hanel",
-      "hora_utc": "2026-11-28T08:30:00+00:00"
+      "hora_utc": "2026-11-29T08:00:00+00:00"
     },
     {
-      "event_id": "13519415",
+      "event_id": "13524955",
       "liga": "Czech Liga Pro",
-      "home": "Petr Saleny",
-      "away": "Viktor Vejvoda",
-      "hora_utc": "2026-11-28T08:30:00+00:00"
+      "home": "Ales Barton",
+      "away": "Richard Wagner",
+      "hora_utc": "2026-11-29T08:00:00+00:00"
     },
     {
-      "event_id": "13519600",
+      "event_id": "13525053",
       "liga": "Czech Liga Pro",
-      "home": "Daniel Cupec",
-      "away": "Andrii Tkachenko",
-      "hora_utc": "2026-11-28T08:30:00+00:00"
-    },
-    {
-      "event_id": "13519748",
-      "liga": "Czech Liga Pro",
-      "home": "Jakub Levicky",
-      "away": "David Heczko",
-      "hora_utc": "2026-11-28T08:30:00+00:00"
-    },
-    {
-      "event_id": "13521740",
-      "liga": "TT Cup",
-      "home": "Lukas Krupnik Jr",
-      "away": "Jakub Lysek",
-      "hora_utc": "2026-11-28T13:10:00+00:00"
+      "home": "Lubor Sulava",
+      "away": "Ladislav Havel 1956",
+      "hora_utc": "2026-11-29T08:00:00+00:00"
     }
   ]
 }\n
