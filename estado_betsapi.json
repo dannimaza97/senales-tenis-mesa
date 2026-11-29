@@ -1,5 +1,5 @@
 {
-  "fecha_utc": "2026-11-28T21:14:51.196280+00:00",
+  "fecha_utc": "2026-11-29T19:03:29.721705+00:00",
   "token_configurado": true,
   "ligas": {
     "TT Elite Series": {
@@ -23,7 +23,7 @@
     "TT Cup": {
       "estado": "ok",
       "http": 200,
-      "partidos": 6,
+      "partidos": 29,
       "codigo_error": ""
     }
   }
