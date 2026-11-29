@@ -1,0 +1,71 @@
+Señales generadas el 29/11/2026 a las 19:14
+
+Cargando historico acumulado guardado...
+ (aviso: tiempo de espera agotado en pagina 7, reintento)
+ (aviso: respuesta no valida de la API, esperando y continuando)
+  TT Elite Series: 447 partidos nuevos anadidos
+  TT Elite Series: backfill anadio 0 partidos historicos (pagina 2874, agotado=True)
+ (aviso: tiempo de espera agotado en pagina 5, reintento)
+ (aviso: tiempo de espera agotado en pagina 7, reintento)
+  Setka Cup: 972 partidos nuevos anadidos
+  Setka Cup: backfill anadio 0 partidos historicos (pagina 2666, agotado=True)
+ (aviso: tiempo de espera agotado en pagina 15, reintento)
+ (aviso: tiempo de espera agotado en pagina 15 tras reintento, me detengo aqui)
+  Czech Liga Pro: 672 partidos nuevos anadidos
+  Czech Liga Pro: backfill anadio 0 partidos historicos (pagina 3667, agotado=True)
+ (aviso: tiempo de espera agotado en pagina 5, reintento)
+ (aviso: tiempo de espera agotado en pagina 6, reintento)
+ (aviso: tiempo de espera agotado en pagina 8, reintento)
+ (aviso: tiempo de espera agotado en pagina 10, reintento)
+ (aviso: presupuesto de tiempo agotado para esta liga, corto en pagina 11)
+  TT Cup: 495 partidos nuevos anadidos
+  TT Cup: backfill anadio 0 partidos historicos (pagina 3301, agotado=True)
+
+Total partidos historicos acumulados: 340988
+Jugadores con rating calculado: 2436
+
+Buscando proximos partidos...
+   (busqueda directa de Mariusz Uniszewski: +10 partidos anadidos)
+   (busqueda directa de Krystian Zawistowski: +30 partidos anadidos)
+   (busqueda directa de Jakub Nadolny: +72 partidos anadidos)
+   (busqueda directa de Marcin Zielinski: +97 partidos anadidos)
+   (busqueda directa de Karel Zurek: +12 partidos anadidos)
+
+======================================================================
+SELECCION DE HOY: 35/35 partidos bloqueados para el dia (primeros 25 intocables + hasta 10 extra si aparecen mejores candidatos; de 78 candidatas esta ejecucion, umbral >=65%)
+======================================================================
+🟡 19:30  TT Elite Series    Jakub Pruszkowski    vs Mariusz Baron        | Ambos ganan set:  74.4%  [P(Jakub Pruszkowski)=91.0% · P(Mariusz Baron)=81.7%] (H2H n=104)
+🟡 19:55  TT Elite Series    Krzysztof Schaniel   vs Oliver Vincenec      | Ambos ganan set:  70.6%  [P(Krzysztof Schaniel)=90.7% · P(Oliver Vincenec)=77.8%] (H2H n=21)
+🟡 20:00  TT Elite Series    Grzegorz Sawicki     vs Pawel Kurek          | Ambos ganan set:  70.2%  [P(Grzegorz Sawicki)=83.7% · P(Pawel Kurek)=83.9%] (H2H n=12)
+🟡 20:15  Setka Cup          Josef Chalupa        vs Vojtech Grubr        | Ambos ganan set:  72.1%  [P(Josef Chalupa)=86.7% · P(Vojtech Grubr)=83.1%] (H2H n=4)
+🟢 20:20  TT Cup             Lukas Vich           vs Zbynek Vyskocil      | Ambos ganan set:  79.1%  [P(Lukas Vich)=90.1% · P(Zbynek Vyskocil)=87.9%] (H2H n=123)
+🟡 20:25  Setka Cup          Valerii Lukianevych  vs Vadim Reva           | Ambos ganan set:  73.5%  [P(Valerii Lukianevych)=89.5% · P(Vadim Reva)=82.1%] (H2H n=34)
+🟢 20:30  TT Elite Series    Maciej Kolek         vs Kamil Rudomina       | Ambos ganan set:  75.5%  [P(Maciej Kolek)=91.6% · P(Kamil Rudomina)=82.4%] (H2H n=34)
+🟢 20:30  Czech Liga Pro     Jan Dzida            vs Radovan Polasek      | Ambos ganan set:  76.0%  [P(Jan Dzida)=88.4% · P(Radovan Polasek)=86.1%] (H2H n=7)
+🟡 20:30  TT Elite Series    Adrian Eliasz        vs Filip Kujawa         | Ambos ganan set:  72.0%  [P(Adrian Eliasz)=84.2% · P(Filip Kujawa)=85.5%] (H2H n=12)
+🟡 20:30  Czech Liga Pro     Jiri Zuzanek         vs Martin Vizek         | Ambos ganan set:  72.9%  [P(Jiri Zuzanek)=83.1% · P(Martin Vizek)=87.7%] (H2H n=9)
+🟡 20:45  Setka Cup          Radovan Pisa         vs Lukas Veigl          | Ambos ganan set:  73.6%  [P(Radovan Pisa)=85.9% · P(Lukas Veigl)=85.7%] (H2H n=18)
+🟡 21:00  Setka Cup          Oleksandr Mytsyk     vs Kostiantyn Klymenko  | Ambos ganan set:  73.6%  [P(Oleksandr Mytsyk)=87.4% · P(Kostiantyn Klymenko)=84.2%] (H2H n=10)
+🟡 21:00  Czech Liga Pro     Daniel Tuma          vs Jiri Zuzanek         | Ambos ganan set:  73.2%  [P(Daniel Tuma)=83.3% · P(Jiri Zuzanek)=87.8%] (H2H n=38)
+🟡 21:00  Czech Liga Pro     Tadeas Zika          vs Jan Dzida            | Ambos ganan set:  70.7%  [P(Tadeas Zika)=75.4% · P(Jan Dzida)=93.7%] (H2H n=48)
+🟡 21:10  TT Cup             Karel Zeman          vs Jakub Volny          | Ambos ganan set:  73.4%  [P(Karel Zeman)=86.3% · P(Jakub Volny)=85.1%] (H2H n=2)
+🟢 21:20  TT Elite Series    Grzegorz Mucha       vs Marcin Zielinski     | Ambos ganan set:  79.1%  [P(Grzegorz Mucha)=84.3% · P(Marcin Zielinski)=93.8%] (H2H n=2)
+🟡 21:20  TT Elite Series    Adam Linek           vs Karol Sulkowski      | Ambos ganan set:  70.7%  [P(Adam Linek)=84.8% · P(Karol Sulkowski)=83.4%] (H2H n=28)
+🟡 21:25  Setka Cup          Andrii Sydorenko 1979 vs Valerii Lukianevych  | Ambos ganan set:  74.0%  [P(Andrii Sydorenko 1979)=89.6% · P(Valerii Lukianevych)=82.6%] (H2H n=29)
+🟡 21:30  Czech Liga Pro     Dmitro Parhomenko    vs Pavel Fojt           | Ambos ganan set:  72.5%  [P(Dmitro Parhomenko)=82.3% · P(Pavel Fojt)=88.1%] (H2H n=42)
+🟢 21:30  Czech Liga Pro     Radovan Polasek      vs Rostislav Niezgoda   | Ambos ganan set:  76.4%  [P(Radovan Polasek)=86.5% · P(Rostislav Niezgoda)=88.3%] (H2H n=0)
+🟡 21:30  Czech Liga Pro     Jiri Louda           vs Denis Hofman         | Ambos ganan set:  72.1%  [P(Jiri Louda)=90.2% · P(Denis Hofman)=79.9%] (H2H n=80)
+🟡 21:35  TT Cup             Jirasek Martin       vs Ladislav Vosyka      | Ambos ganan set:  71.7%  [P(Jirasek Martin)=86.2% · P(Ladislav Vosyka)=83.2%] (H2H n=24)
+🟡 21:45  Setka Cup          Vojtech Grubr        vs Lukas Veigl          | Ambos ganan set:  71.3%  [P(Vojtech Grubr)=84.3% · P(Lukas Veigl)=84.6%] (H2H n=8)
+🟢 22:00  Czech Liga Pro     Pavel Fojt           vs Jiri Plachy          | Ambos ganan set:  79.7%  [P(Pavel Fojt)=85.9% · P(Jiri Plachy)=92.7%] (H2H n=89)
+🟡 22:00  Czech Liga Pro     Denis Hofman         vs Viktor Vejvoda       | Ambos ganan set:  71.0%  [P(Denis Hofman)=81.9% · P(Viktor Vejvoda)=86.6%] (H2H n=30)
+🟡 22:00  Setka Cup          Vaclav Coubal        vs Milan Cuba           | Ambos ganan set:  70.2%  [P(Vaclav Coubal)=83.8% · P(Milan Cuba)=83.9%] (H2H n=7)
+🟡 22:05  TT Elite Series    Filip Kujawa         vs Karol Sulkowski      | Ambos ganan set:  74.9%  [P(Filip Kujawa)=89.3% · P(Karol Sulkowski)=83.9%] (H2H n=42)
+🟡 22:05  TT Elite Series    Kamil Rudomina       vs Jakub Nadolny        | Ambos ganan set:  71.0%  [P(Kamil Rudomina)=80.0% · P(Jakub Nadolny)=88.7%] (H2H n=12)
+🟢 22:15  Setka Cup          Bohdan Chaikovskyi   vs Oleksandr Pohonov    | Ambos ganan set:  76.3%  [P(Bohdan Chaikovskyi)=85.7% · P(Oleksandr Pohonov)=89.0%] (H2H n=49)
+🟡 22:25  TT Cup             Marek Kulisek        vs Ondrej Fiklik        | Ambos ganan set:  72.3%  [P(Marek Kulisek)=83.3% · P(Ondrej Fiklik)=86.8%] (H2H n=179)
+🟢 22:30  Czech Liga Pro     Marcel Pikous        vs Jiri Louda           | Ambos ganan set:  77.5%  [P(Marcel Pikous)=86.9% · P(Jiri Louda)=89.2%] (H2H n=107)
+🟡 22:30  Czech Liga Pro     Lukas Krok           vs Dmitro Parhomenko    | Ambos ganan set:  73.1%  [P(Lukas Krok)=85.0% · P(Dmitro Parhomenko)=85.9%] (H2H n=37)
+🟡 22:30  Czech Liga Pro     Daniel Tuma          vs Martin Vizek         | Ambos ganan set:  72.3%  [P(Daniel Tuma)=83.0% · P(Martin Vizek)=87.1%] (H2H n=31)
+🟡 22:30  Czech Liga Pro     Tadeas Zika          vs Radovan Polasek      | Ambos ganan set:  71.9%  [P(Tadeas Zika)=84.8% · P(Radovan Polasek)=84.8%] (H2H n=143)
+🟡 22:45  Setka Cup          Vitaliy Zharskiy     vs Oleksandr Pohonov    | Ambos ganan set:  72.8%  [P(Vitaliy Zharskiy)=87.4% · P(Oleksandr Pohonov)=83.3%] (H2H n=31)
