@@ -1,0 +1,69 @@
+Señales generadas el 04/12/2026 a las 17:26
+
+Cargando historico acumulado guardado...
+  TT Elite Series: 1000 partidos nuevos anadidos
+  TT Elite Series: backfill anadio 0 partidos historicos (pagina 2874, agotado=True)
+  Setka Cup: 980 partidos nuevos anadidos
+  Setka Cup: backfill anadio 0 partidos historicos (pagina 2666, agotado=True)
+  Czech Liga Pro: 965 partidos nuevos anadidos
+  Czech Liga Pro: backfill anadio 0 partidos historicos (pagina 3667, agotado=True)
+ (aviso: tiempo de espera agotado en pagina 11, reintento)
+  TT Cup: 994 partidos nuevos anadidos
+  TT Cup: backfill anadio 0 partidos historicos (pagina 3301, agotado=True)
+
+Total partidos historicos acumulados: 342341
+Jugadores con rating calculado: 2446
+
+Buscando proximos partidos...
+   (busqueda directa de Lukasz Francka: +10 partidos anadidos)
+   (busqueda directa de Slawomir Pabjanczyk: +20 partidos anadidos)
+   (busqueda directa de Rafal Dlugaj: +80 partidos anadidos)
+   (busqueda directa de Jakub Lamperski: +95 partidos anadidos)
+   (busqueda directa de Pavlo Bohdan: +30 partidos anadidos)
+   (busqueda directa de Vlastimil Honemann: +100 partidos anadidos)
+   (busqueda directa de Vadym Nechyporuk: +99 partidos anadidos)
+   (busqueda directa de Denys Kantarevych: +94 partidos anadidos)
+   (busqueda directa de Jaromir Benek: +44 partidos anadidos)
+   (busqueda directa de Jan Kucharcik: +20 partidos anadidos)
+   (busqueda directa de Jan Rambousek: +28 partidos anadidos)
+   (busqueda directa de Matej Zaboj: +88 partidos anadidos)
+   (busqueda directa de Tomas Motacek: +98 partidos anadidos)
+
+======================================================================
+SELECCION DE HOY: 35/35 partidos bloqueados para el dia (primeros 25 intocables + hasta 10 extra si aparecen mejores candidatos; de 111 candidatas esta ejecucion, umbral >=65%)
+======================================================================
+🟡 18:25  Setka Cup          Nazar Danyliuk       vs Dmytro Zeniuk        | Ambos ganan set:  74.9%  [P(Nazar Danyliuk)=89.6% · P(Dmytro Zeniuk)=83.5%] (H2H n=31)
+🟢 18:30  Czech Liga Pro     Tomas Dousek         vs Tadeas Zika          | Ambos ganan set:  77.1%  [P(Tomas Dousek)=88.9% · P(Tadeas Zika)=86.7%] (H2H n=77)
+🟡 18:30  Czech Liga Pro     Rotislav Hasmanda    vs Martin Stefek        | Ambos ganan set:  74.5%  [P(Rotislav Hasmanda)=85.7% · P(Martin Stefek)=87.0%] (H2H n=43)
+🟡 19:10  Setka Cup          Vladyslav Mishchenko vs Andrii Hrabskyi      | Ambos ganan set:  73.2%  [P(Vladyslav Mishchenko)=83.4% · P(Andrii Hrabskyi)=87.8%] (H2H n=28)
+🟡 19:30  Setka Cup          Vlastimil Honemann   vs Martin Bruk          | Ambos ganan set:  72.3%  [P(Vlastimil Honemann)=86.9% · P(Martin Bruk)=83.3%] (H2H n=2)
+🟢 19:35  Setka Cup          Nazar Kovalchuk      vs Andrii Zeniuk        | Ambos ganan set:  76.7%  [P(Nazar Kovalchuk)=87.3% · P(Andrii Zeniuk)=87.9%] (H2H n=5)
+🟡 19:45  Setka Cup          Jakub Senk           vs Stepan Rejent        | Ambos ganan set:  72.9%  [P(Jakub Senk)=85.1% · P(Stepan Rejent)=85.7%] (H2H n=6)
+🟡 19:45  TT Cup             Ivan Heuman          vs Ales Cizek           | Ambos ganan set:  72.2%  [P(Ivan Heuman)=81.4% · P(Ales Cizek)=88.7%] (H2H n=14)
+🟢 20:00  Setka Cup          Jan Simecek Jnr      vs Petr Orlowski        | Ambos ganan set:  77.0%  [P(Jan Simecek Jnr)=87.6% · P(Petr Orlowski)=87.9%] (H2H n=21)
+🟢 20:15  Setka Cup          Lukas Veigl          vs Stepan Rejent        | Ambos ganan set:  75.7%  [P(Lukas Veigl)=90.5% · P(Stepan Rejent)=83.6%] (H2H n=29)
+🟡 20:20  TT Cup             Daniel Zelezny       vs Jaroslav Dohnal      | Ambos ganan set:  73.1%  [P(Daniel Zelezny)=79.8% · P(Jaroslav Dohnal)=91.6%] (H2H n=36)
+🟢 20:30  Czech Liga Pro     Marcel Heczko        vs Jakub Levicky        | Ambos ganan set:  78.9%  [P(Marcel Heczko)=87.9% · P(Jakub Levicky)=89.7%] (H2H n=77)
+🟢 20:30  Setka Cup          Vlastimil Honemann   vs Petr Orlowski        | Ambos ganan set:  77.0%  [P(Vlastimil Honemann)=86.9% · P(Petr Orlowski)=88.6%] (H2H n=4)
+🟢 20:45  Setka Cup          Jakub Senk           vs Jan Krames Sr        | Ambos ganan set:  75.9%  [P(Jakub Senk)=87.5% · P(Jan Krames Sr)=86.7%] (H2H n=2)
+🟡 20:45  TT Cup             Ivan Heuman          vs Patrik Marsalek      | Ambos ganan set:  74.8%  [P(Ivan Heuman)=86.5% · P(Patrik Marsalek)=86.4%] (H2H n=1)
+🟢 20:50  TT Cup             Jean-Baptiste Cousin vs Martin Boltik        | Ambos ganan set:  76.3%  [P(Jean-Baptiste Cousin)=86.7% · P(Martin Boltik)=88.0%] (H2H n=6)
+🟡 21:00  Setka Cup          Jan Simecek Jnr      vs Martin Bruk          | Ambos ganan set:  73.4%  [P(Jan Simecek Jnr)=88.2% · P(Martin Bruk)=83.3%] (H2H n=2)
+🟡 21:00  Czech Liga Pro     Matej Becak          vs Marcel Heczko        | Ambos ganan set:  74.8%  [P(Matej Becak)=87.4% · P(Marcel Heczko)=85.6%] (H2H n=1)
+🟡 21:10  TT Cup             Michal Henzel        vs Jakub Volny          | Ambos ganan set:  72.3%  [P(Michal Henzel)=87.0% · P(Jakub Volny)=83.1%] (H2H n=5)
+🟢 21:15  Setka Cup          Lukas Veigl          vs Jakub Senk           | Ambos ganan set:  75.6%  [P(Lukas Veigl)=86.2% · P(Jakub Senk)=87.7%] (H2H n=5)
+🟡 21:15  TT Cup             Ales Cizek           vs Jakub Travnicek      | Ambos ganan set:  72.8%  [P(Ales Cizek)=83.2% · P(Jakub Travnicek)=87.5%] (H2H n=26)
+🟢 21:20  TT Cup             Daniel Zelezny       vs Martin Boltik        | Ambos ganan set:  75.7%  [P(Daniel Zelezny)=86.6% · P(Martin Boltik)=87.4%] (H2H n=3)
+🟡 21:25  TT Cup             Marek Kulisek        vs Jachym Zacharda      | Ambos ganan set:  71.9%  [P(Marek Kulisek)=84.5% · P(Jachym Zacharda)=85.1%] (H2H n=8)
+🟢 21:30  Setka Cup          Vlastimil Honemann   vs Jan Simecek Jnr      | Ambos ganan set:  76.6%  [P(Vlastimil Honemann)=86.9% · P(Jan Simecek Jnr)=88.2%] (H2H n=2)
+🟡 21:30  Czech Liga Pro     Jakub Levicky        vs Samuel Byrtus        | Ambos ganan set:  73.4%  [P(Jakub Levicky)=84.7% · P(Samuel Byrtus)=86.7%] (H2H n=45)
+🟢 21:45  Setka Cup          Stepan Rejent        vs Jan Krames Sr        | Ambos ganan set:  79.8%  [P(Stepan Rejent)=88.0% · P(Jan Krames Sr)=90.7%] (H2H n=39)
+🟢 21:45  TT Cup             Ivan Heuman          vs Jakub Travnicek      | Ambos ganan set:  78.3%  [P(Ivan Heuman)=87.7% · P(Jakub Travnicek)=89.3%] (H2H n=25)
+🟡 21:50  TT Cup             Jaroslav Dohnal      vs Jean-Baptiste Cousin | Ambos ganan set:  72.7%  [P(Jaroslav Dohnal)=91.4% · P(Jean-Baptiste Cousin)=79.6%] (H2H n=46)
+🟢 22:00  Czech Liga Pro     Samuel Byrtus        vs Marcel Heczko        | Ambos ganan set:  84.6%  [P(Samuel Byrtus)=93.0% · P(Marcel Heczko)=91.0%] (H2H n=33)
+🟢 22:00  Setka Cup          Orest Hura           vs Vadym Nechyporuk     | Ambos ganan set:  78.1%  [P(Orest Hura)=89.0% · P(Vadym Nechyporuk)=87.7%] (H2H n=0)
+🟡 22:20  TT Cup             Daniel Zelezny       vs Jean-Baptiste Cousin | Ambos ganan set:  73.0%  [P(Daniel Zelezny)=90.1% · P(Jean-Baptiste Cousin)=81.0%] (H2H n=35)
+🟢 22:30  Czech Liga Pro     Martin Stefek        vs Vaclav Dolezal       | Ambos ganan set:  76.6%  [P(Martin Stefek)=82.6% · P(Vaclav Dolezal)=92.7%] (H2H n=44)
+🟡 22:30  Setka Cup          Oleh Napirko         vs Yurii Shmyndra       | Ambos ganan set:  74.3%  [P(Oleh Napirko)=88.2% · P(Yurii Shmyndra)=84.2%] (H2H n=9)
+🟡 22:30  Czech Liga Pro     Matej Becak          vs Jakub Levicky        | Ambos ganan set:  73.7%  [P(Matej Becak)=88.4% · P(Jakub Levicky)=83.3%] (H2H n=9)
+🟢 22:50  TT Cup             Martin Boltik        vs Jaroslav Dohnal      | Ambos ganan set:  79.0%  [P(Martin Boltik)=84.1% · P(Jaroslav Dohnal)=93.9%] (H2H n=25)
